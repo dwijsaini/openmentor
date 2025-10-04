@@ -9,90 +9,68 @@
 </head>
 <body>
     <div class="dashboard-container">
-        <!-- Welcome Section with Quick Actions -->
-        <div class="welcome-section">
-            <div class="welcome-header">
-                <h1>Welcome, <span id="mentor-name"></span>! <span id="verified-status"></span></h1>
-                <div class="quick-actions">
-                    <button class="action-btn"><i class="fas fa-calendar-plus"></i> Schedule Session</button>
-                    <button class="action-btn"><i class="fas fa-bell"></i> Notifications</button>
-                    <button class="action-btn"><i class="fas fa-cog"></i> Settings</button>
-                </div>
+        <div class="dashboard-header">
+            <div class="welcome-section">
+                <h1>Welcome, Mentor! <span id="mentor-name"></span></h1>
+                <p class="subtitle">Your hub for helping students succeed</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn btn-primary" id="office-hours-btn">
+                    <i class="fas fa-clock"></i> Set Office Hours
+                </button>
+                <button onclick="firebase.auth().signOut().then(() => window.location.href = 'index.html')" 
+                        class="btn btn-outline">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
             </div>
         </div>
 
-        <!-- Statistics Cards -->
-        <div class="stats-container">
-            <div class="stat-card">
-                <i class="fas fa-users"></i>
-                <div class="stat-info">
-                    <h3>Active Mentees</h3>
-                    <p id="active-mentees">0</p>
-                </div>
-            </div>
-            <div class="stat-card">
-                <i class="fas fa-clock"></i>
-                <div class="stat-info">
-                    <h3>Hours Mentored</h3>
-                    <p id="mentored-hours">0</p>
-                </div>
-            </div>
-            <div class="stat-card">
-                <i class="fas fa-star"></i>
-                <div class="stat-info">
-                    <h3>Rating</h3>
-                    <p id="mentor-rating">0.0</p>
-                </div>
-            </div>
-            <div class="stat-card">
-                <i class="fas fa-graduation-cap"></i>
-                <div class="stat-info">
-                    <h3>Students Helped</h3>
-                    <p id="helped-count">0</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mentor Profile and Progress Section -->
-        <div class="profile-progress-container">
-            <div class="mentor-profile-card">
-                <div class="profile-header">
-                    <div class="profile-avatar">
-                        <i class="fas fa-user-circle"></i>
+        <div class="dashboard-grid">
+            <div class="main-content">
+                <section class="active-sessions">
+                    <h2><i class="fas fa-users"></i> Active Sessions</h2>
+                    <div class="grid-container" id="mentee-grid">
+                        <p class="loading">Loading active sessions...</p>
                     </div>
-                    <div class="profile-info">
-                        <h2 id="profile-name"></h2>
-                        <p id="specialization">Specialization: <span id="mentor-specialization"></span></p>
-                        <div class="expertise-tags" id="expertise-tags">
-                            <!-- Tags will be added dynamically -->
+                </section>
+
+                <section class="session-requests">
+                    <h2><i class="fas fa-bell"></i> Session Requests</h2>
+                    <div class="grid-container" id="requests-grid">
+                        <p class="loading">Loading requests...</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="dashboard-sidebar">
+                <div class="mentor-stats-box">
+                    <div class="stats-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Your Impact</h3>
+                    </div>
+                    <div class="stats-content">
+                        <div class="stat-item">
+                            <span class="stat-label">Students Helped</span>
+                            <span class="stat-value" id="helped-count">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Status</span>
+                            <span class="stat-value" id="verified-status">-</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Rating</span>
+                            <span class="stat-value">⭐ 4.9</span>
                         </div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="progress-card">
-                <h3>Mentoring Progress</h3>
-                <div class="progress-bar">
-                    <div class="progress" id="mentoring-progress"></div>
-                </div>
-                <div class="progress-stats">
-                    <span>Monthly Goal: <strong id="monthly-goal">20</strong> sessions</span>
-                    <span>Completed: <strong id="completed-sessions">0</strong> sessions</span>
-                </div>
-            </div>
-        </div>
 
-        <!-- Upcoming Sessions -->
-        <div class="sessions-container">
-            <h2><i class="fas fa-calendar"></i> Upcoming Sessions</h2>
-            <div class="sessions-grid" id="upcoming-sessions">
-                <!-- Sessions will be added dynamically -->
-            </div>
-        </div>
-
-        <!-- Mentee Grid -->
-        <h2><i class="fas fa-users"></i> Your Mentees</h2>
-        <div class="grid-container" id="mentee-grid">
+                <div class="upcoming-sessions">
+                    <h3>Upcoming Sessions</h3>
+                    <div id="upcoming-sessions-list">
+                        <p class="no-content">No upcoming sessions</p>
+                    </div>
+                </div>
+            </aside>
         </div>
     </div>
 
@@ -115,6 +93,6 @@
         }
     </script>
     <script src="data.js"></script> 
-    <script src="mentor_dashboard.js"></script> 
+    <script src="mentor-dashboard.js"></script>
 </body>
 </html>

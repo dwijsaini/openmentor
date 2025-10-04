@@ -1,0 +1,131 @@
+{
+    "mentors": [
+        {
+            "id": "m1",
+            "name": "Sarah Wilson",
+            "avatar": "https://ui-avatars.com/api/?name=Sarah+Wilson&background=0D8ABC&color=fff",
+            "skills": ["React", "Node.js", "TypeScript", "AWS"],
+            "subject": "Full Stack Development",
+            "helpedCount": 156,
+            "verified": true,
+            "rating": 4.9,
+            "experience": 8,
+            "price": 50,
+            "availability": "Available Now",
+            "languages": ["English", "Spanish"],
+            "bio": "Senior Full Stack Developer with 8+ years of experience in building scalable web applications."
+        },
+        {
+            "id": "m2",
+            "name": "David Chen",
+            "avatar": "https://ui-avatars.com/api/?name=David+Chen&background=2E7D32&color=fff",
+            "skills": ["Python", "Machine Learning", "Data Science", "TensorFlow"],
+            "subject": "AI & Machine Learning",
+            "helpedCount": 203,
+            "verified": true,
+            "rating": 4.8,
+            "experience": 6,
+            "price": 60,
+            "availability": "Available in 1 hour",
+            "languages": ["English", "Mandarin"],
+            "bio": "ML Engineer specializing in deep learning and computer vision."
+        },
+        {
+            "id": "m3",
+            "name": "Emma Rodriguez",
+            "avatar": "https://ui-avatars.com/api/?name=Emma+Rodriguez&background=C2185B&color=fff",
+            "skills": ["UI/UX", "React", "Frontend", "Design Systems"],
+            "subject": "Frontend Development",
+            "helpedCount": 134,
+            "verified": true,
+            "rating": 4.9,
+            "experience": 5,
+            "price": 45,
+            "availability": "Available Now",
+            "languages": ["English", "Spanish"],
+            "bio": "Frontend architect passionate about creating beautiful and accessible user interfaces."
+        },
+        {
+            "id": "m4",
+            "name": "Alex Kumar",
+            "avatar": "https://ui-avatars.com/api/?name=Alex+Kumar&background=5E35B1&color=fff",
+            "skills": ["DevOps", "Kubernetes", "Docker", "CI/CD"],
+            "subject": "DevOps & Cloud",
+            "helpedCount": 178,
+            "verified": true,
+            "rating": 4.7,
+            "experience": 7,
+            "price": 55,
+            "availability": "Available in 2 hours",
+            "languages": ["English", "Hindi"],
+            "bio": "Cloud architect specializing in containerization and automation."
+        }
+    ],
+    "videos": [
+        {
+            "id": "v1",
+            "title": "Building Modern Web Apps with React",
+            "mentor": "Sarah Wilson",
+            "thumbnail": "https://img.youtube.com/vi/w7ejDZ8SWv8/maxresdefault.jpg",
+            "url": "https://www.youtube.com/embed/w7ejDZ8SWv8",
+            "duration": "45:00",
+            "level": "Intermediate",
+            "views": 15234,
+            "likes": 1250,
+            "description": "Learn how to build scalable React applications using modern best practices."
+        },
+        {
+            "id": "v2",
+            "title": "Python for Machine Learning",
+            "mentor": "David Chen",
+            "thumbnail": "https://img.youtube.com/vi/7eh4d6sabA0/maxresdefault.jpg",
+            "url": "https://www.youtube.com/embed/7eh4d6sabA0",
+            "duration": "38:15",
+            "level": "Advanced",
+            "views": 12567,
+            "likes": 980,
+            "description": "Deep dive into Python libraries for machine learning and data analysis."
+        },
+        {
+            "id": "v3",
+            "title": "Mastering CSS Grid and Flexbox",
+            "mentor": "Emma Rodriguez",
+            "thumbnail": "https://img.youtube.com/vi/JJSoEo8JSnc/maxresdefault.jpg",
+            "url": "https://www.youtube.com/embed/JJSoEo8JSnc",
+            "duration": "32:45",
+            "level": "Intermediate",
+            "views": 9876,
+            "likes": 850,
+            "description": "Learn modern CSS layout techniques to create responsive designs."
+        }
+    ],
+    "topics": [
+        {
+            "id": "t1",
+            "name": "React Development",
+            "description": "Learn React from basic to advanced concepts",
+            "mentors": ["m1", "m3"],
+            "activeStudents": 234,
+            "tags": ["Frontend", "JavaScript", "React"],
+            "difficulty": "Intermediate"
+        },
+        {
+            "id": "t2",
+            "name": "Machine Learning Fundamentals",
+            "description": "Understanding core ML concepts and implementations",
+            "mentors": ["m2"],
+            "activeStudents": 189,
+            "tags": ["Python", "ML", "Data Science"],
+            "difficulty": "Advanced"
+        },
+        {
+            "id": "t3",
+            "name": "Cloud DevOps",
+            "description": "Master modern DevOps practices and tools",
+            "mentors": ["m4"],
+            "activeStudents": 156,
+            "tags": ["DevOps", "AWS", "Docker"],
+            "difficulty": "Advanced"
+        }
+    ]
+}
